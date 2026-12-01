@@ -1,6 +1,6 @@
 ---
-title: "Dreamwidth HTML & CSS: what actually works, and why"
-subtitle: "What works in Dreamwidth's Custom CSS and in HTML posts and modules, and why. Checked against Dreamwidth's source code."
+title: "Dreamwidth HTML & CSS: what actually works and why"
+subtitle: "What works in Dreamwidth's Custom CSS and in HTML posts and modules and why. Checked against Dreamwidth's source code."
 date: "2026-11-30"
 ---
 
