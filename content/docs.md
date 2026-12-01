@@ -8,7 +8,7 @@ date: "2026-11-30"
 
 ---
 
-## 1. Two places your styling can live
+## 1. Three places your styling can live
 
 | Where | What it is | Can it use `:hover`, `:target`, `:checked`, `::before`? |
 |---|---|---|
