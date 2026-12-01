@@ -24,7 +24,7 @@
     "ts-node": "^10.9.2",
     "typescript": "^5.9.3"
   },
-  "name": "story-of-a-website",
+  "name": "dw-css-documentation",
   "version": "1.0.0",
   "description": "This is the existing [blog-starter](https://github.com/vercel/next.js/tree/canary/examples/blog-starter) plus TypeScript.",
   "main": "postcss.config.js",

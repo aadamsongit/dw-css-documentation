@@ -6,8 +6,8 @@ const sans = Inter({ subsets: ["latin"], variable: "--font-sans" });
 const serif = Source_Serif_4({ subsets: ["latin"], variable: "--font-serif" });
 
 export const metadata: Metadata = {
-  title: "Title goes here",
-  description: "Subtitle goes here.",
+  title: "Dreamwidth HTML & CSS documentation",
+  description: "What works in Dreamwidth's Custom CSS and HTML, and why.",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

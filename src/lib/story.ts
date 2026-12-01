@@ -7,8 +7,8 @@ export type Chapter = { id: string; title: string };
 
 const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
 
-// The whole writeup lives in content/story.md. Every "## " heading becomes a chapter.
-export async function getStory(file = "story.md") {
+// Renders a Markdown file from content/. Every "## " heading becomes a chapter.
+export async function getStory(file = "docs.md") {
   const raw = fs.readFileSync(path.join(process.cwd(), "content", file), "utf8");
   const { data, content } = matter(raw);
   const chapters: Chapter[] = [...content.matchAll(/^## (.+)$/gm)].map((m) => ({ id: slug(m[1].replace(/[*_`]/g, "")), title: m[1].replace(/^\d+\.\s*/, "").replace(/[*_`]/g, "").trim() }));
