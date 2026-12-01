@@ -36,6 +36,8 @@ Read this before any change. If a request seems to conflict with it, ask before 
 ## Decisions
 - 2026-11-30: the Dreamwidth HTML/CSS findings wiki lives on this site as its own page, `/dreamwidth-html-css`, from `content/dreamwidth-html-css.md` (her call: "the new story *obviously*" / "use the MD"). The story stays at `/`. Tables via `remark-gfm`.
 
+- 2026-11-30: deployed to Vercel production at https://story-of-a-website.vercel.app (wiki: /dreamwidth-html-css). Redeploy: `pnpm dlx vercel@latest deploy --prod --yes`.
+
 ## Open
 - Visual polish beyond the clean shell (she said "prettier, sleeker"): not started; propose before building.
 - Assets: none yet besides placeholders.
