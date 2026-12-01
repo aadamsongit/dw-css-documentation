@@ -33,6 +33,9 @@ Read this before any change. If a request seems to conflict with it, ask before 
 - Design questions go to her with one recommendation, not a menu.
 - Record new decisions in this file as they're made.
 
+## Decisions
+- 2026-11-30: the Dreamwidth HTML/CSS findings wiki lives on this site as its own page, `/dreamwidth-html-css`, from `content/dreamwidth-html-css.md` (her call: "the new story *obviously*" / "use the MD"). The story stays at `/`. Tables via `remark-gfm`.
+
 ## Open
 - Visual polish beyond the clean shell (she said "prettier, sleeker"): not started; propose before building.
 - Assets: none yet besides placeholders.

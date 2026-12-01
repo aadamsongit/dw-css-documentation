@@ -19,3 +19,6 @@ html { scroll-behavior: smooth; }
 .story figure.wide { max-width: 1000px; }
 .story figure img, .story figure video { width: 100%; height: auto; border-radius: 6px; display: block; background: #f2f2f2; }
 .story figcaption { font-family: var(--font-sans), system-ui, sans-serif; font-size: 0.875rem; color: #6b6b6b; text-align: center; margin-top: 0.75rem; }
+.story table { width: 100%; max-width: 760px; border-collapse: collapse; margin-top: 1.6em; font-family: var(--font-sans), system-ui, sans-serif; font-size: 0.95rem; line-height: 1.5; }
+.story th, .story td { border-bottom: 1px solid #e5e5e5; padding: 0.6rem 0.5rem; text-align: left; vertical-align: top; }
+.story hr { border: 0; border-top: 1px solid #e5e5e5; margin-top: 3rem; }
