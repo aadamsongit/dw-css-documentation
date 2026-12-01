@@ -13,7 +13,8 @@ date: "2026-11-30"
 | Where | What it is | Can it use `:hover`, `:target`, `:checked`, `::before`? |
 |---|---|---|
 | **Custom CSS** (journal-wide, in your style settings) | A real stylesheet | Yes |
-| **HTML in posts, the Custom Text module, profile bio, comments** | HTML run through the HTML cleaner | No. Only inline `style="..."` survives, and inline styles can't use pseudoclasses anywhere on the web |
+| **HTML in posts, the Custom Text module, comments** | HTML run through the HTML cleaner | No. Only inline `style="..."` survives, and inline styles can't use pseudoclasses anywhere on the web |
+| **Profile bio** | HTML run through the strictest cleaner | No CSS at all. `<style>` tags are deleted and inline `style` attributes are stripped too (`clean_userbio`) |
 
 Rule of thumb: put all your CSS in Custom CSS, and keep the HTML in posts/modules to structure and class names.
 
@@ -31,6 +32,7 @@ The CSS cleaner (`cgi-bin/CSS/Cleaner.pm`) doesn't drop the bad line. It discard
 
 ## 3. HTML in posts and modules
 
+- **Profile bios are the most restrictive:** `<style>` tags are deleted, inline `style` attributes are stripped, and ids are removed, so a bio can't carry any CSS (`clean_userbio`: `attrstrip => [style]`, `cleancss => 1`).
 - **`<style>` tags are deleted, with their contents.** Posts, Custom Text, bios, subjects, and comments all "eat" `style` (along with `head`, `title`, `layer`, `iframe`, `applet`, `object`, and more). (`CleanHTML.pm`, `$subject_eat`, reused for entries and bios.)
 - **Every `id` attribute is removed** from posts and Custom Text (`clean_event` runs with `cleancss`, which strips `id`). So `#anchor` links have no target, and **`:target` can never match**. Comments are stricter: they also remove `class`.
 - **Inline `style` is deleted entirely** if it contains `/*`, `[`, or the words `absolute`, `fixed`, `expression`, `eval`, `behavior`, `cookie`, `document`, `window`, `javascript`, `-moz-binding`. Writing `position: absolute` inline silently wipes every style on that element.
