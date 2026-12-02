@@ -9,7 +9,7 @@ Read this before any change. If a request seems to conflict with it, ask before 
 
 ## Constraints
 1. **Documentation, not narrative.** Reference-style; no story of her build, no personal framing.
-2. **Clean, centered reading layout** (Medium-like). Nothing from the old hackathon blog's look.
+2. **Clean, centered reading layout** (Medium-like). Nothing from the retired blog's look.
 3. **Every claim checked against Dreamwidth's source** (github.com/dreamwidth/dreamwidth), with file and line references.
 4. **Privacy:** no identifying info: no journal name, username, character names, or screenshots of her journal. (Naming Dreamwidth itself is the subject of the docs. Confirm with her if in doubt.)
 
